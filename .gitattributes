@@ -1,0 +1,17 @@
+﻿* text=auto
+
+*.png binary
+*.jpg binary
+*.ico binary
+*.dbf binary
+*.fpt binary
+*.scx binary
+*.SCT binary
+*.vcx binary
+*.vct binary
+*.VCT binary
+*.exe binary
+
+*.ps1 text eol=crlf
+*.sh  text eol=lf
+*.prg text eol=crlf

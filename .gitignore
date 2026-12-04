@@ -1,0 +1,16 @@
+﻿# VFP 生成的文件
+*.fxp
+*.fxp
+*.err
+*.bak
+build.pjx
+build.pjt
+dist/
+release/
+FOXUSER.DBF
+FOXUSER.FPT
+*.log
+
+# 系统
+Thumbs.db
+.DS_Store

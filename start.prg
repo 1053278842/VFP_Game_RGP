@@ -1,2 +1,8 @@
-SET DEFAULT TO e:\new!\
+LOCAL cDir
+cDir = JUSTPATH(SYS(16))
+IF EMPTY(cDir)
+  cDir = CURDIR()
+ENDIF
+SET DEFAULT TO (cDir)
 DO FORM fire
+READ EVENTS
