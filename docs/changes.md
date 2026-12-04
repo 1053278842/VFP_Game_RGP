@@ -13,7 +13,7 @@
 | 设计期贴图指向作者桌面 | `..\vs\...loading.gif`、`..\鼠.ico` 全红叉 | 技能按钮改指 `精灵.png`，主角/子弹改相对路径 `贴图\...` |
 | 类库 `image` 类没有 Picture | 敌人全是红叉 | 给 `p1_zd`、`ai_dog`、`ai_magic`、`ai_magic_zd`、`ai_tms`、`ai_boss_slm` 补 `Picture = "贴图\未标题-1.bmp"` |
 | 默认窗口标题 `Form1` | 看不出是什么游戏 | 改成 `RGP` |
-| 没有背景 | 空白窗口 | 表单 `Picture` 设为 `底纹.jpg` |
+| 背景图多余 | 2026 版曾把 `底纹.jpg` 设成表单背景，实际是多余装饰 | 已从表单 `Picture` 移除，运行时为纯色背景 |
 
 ## 新增
 
@@ -24,6 +24,12 @@
 | `images/` | 截图 |
 | `docs/` | 本套文档 |
 | `README.md` | 落地页 |
+
+## 退出与窗口
+
+- 原版 `start.prg` 用了 `SET SYSMENU OFF`，编译后 VFP 主窗口没有系统菜单，看起来「关不掉」。
+- 新版去掉了 `SET SYSMENU OFF`，窗口恢复菜单栏；另外随包提供 `RGP_Launcher.exe`，托盘图标 + `Ctrl+Alt+Q` 可随时结束游戏。
+- 表单仍是 VFP 6 的 in-screen 形态，所以外面仍有一层 VFP 主窗口，这是原工程的结构。
 
 ## 发布
 
