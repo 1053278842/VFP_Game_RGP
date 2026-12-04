@@ -88,6 +88,7 @@ flowchart LR
 | [docs/usage.md](docs/usage.md) | 操作、技能、胜负条件 |
 | [docs/troubleshooting.md](docs/troubleshooting.md) | 常见报错与排查 |
 | [docs/changes.md](docs/changes.md) | 2026 年相对原版的改动 |
+| [docs/performance.md](docs/performance.md) | 性能优化记录（去空转、去宏、实体上限） |
 
 ## 说明
 
